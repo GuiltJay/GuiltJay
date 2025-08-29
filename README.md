@@ -1,23 +1,15 @@
-# Hi there 👋 I'm GuiltJay
+<h1 align="center">Hi, I'm GuiltyJay 👋</h1>
 
-I'm a passionate Python developer and Electrical & Computer Engineering (ECE) student who loves bridging the gap between software and hardware [[27]]. I enjoy creating projects that involve Python programming interacting with physical devices, exploring the exciting world of embedded systems [[15]].
+I'm an **ECE student** who loves to bridge the gap between hardware and software. My projects are a mix of circuit design and code, and I get a kick out of seeing them come to life.
 
-## 🛠️ What I Work With
-- **Languages:** Python, C/C++
-- **Hardware Platforms:** Arduino, Raspberry Pi [[28]]
-- **Interests:** Embedded Systems, IoT, Electronics Projects [[25]]
-- **Tools:** Git, VS Code
+I'm primarily a **Python developer** and use it for everything from data processing to controlling hardware. I'm always looking for new challenges and love to learn by building.
 
-## 🌱 Currently Learning
-Deepening my knowledge in microcontroller programming and optimizing Python for hardware interaction.
+### 🛠️ What I'm working on
+- Integrating microcontrollers with web applications.
+- Building small IoT devices for personal use.
+- Improving my skills in embedded systems and machine learning.
 
-## 📫 How to reach me
-- [GitHub](https://github.com/GuiltJay)
-<!-- Consider adding other links like LinkedIn, Twitter, or an email -->
+---
 
-## 📊 GitHub Stats
-<!-- You can add dynamic stats later using a service -->
-[![GuiltJay's GitHub stats](https://github-readme-stats.vercel.app/api?username=GuiltJay&show_icons=true)](https://github.com/GuiltJay)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GuiltJay)](https://github.com/GuiltJay)
-
-*Check out the repositories tab to see some of my Python and hardware-related projects!*
+### 📫 Connect with me
+Feel free to reach out or check out my work!
